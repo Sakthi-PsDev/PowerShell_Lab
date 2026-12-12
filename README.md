@@ -1,4 +1,4 @@
-***** Hello World *******
+<< Hello World >>
 
 I'm using this repo to share "PowerShell" codes\scripts, anyone can use this to learn PowerShell.
 
