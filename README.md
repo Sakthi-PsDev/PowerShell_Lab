@@ -1,10 +1,10 @@
 << Hello World >>
 
-I'm using this repo to share "PowerShell" codes\scripts, anyone can use this to learn PowerShell.
+I'm using this repo primarily to share "PowerShell" codes\scripts, anyone can use this to learn PowerShell.
 
-There can be some python scripts too
+you can find python scripts too
 
-Also you can find some scripts that may help you to do some automations or to perform system administration\dev related tasks.
+That scripts may help you to do some automations or to perform system administration\dev related tasks.
 
 Revisit for new scripts :)
 
