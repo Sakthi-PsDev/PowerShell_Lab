@@ -1,6 +1,6 @@
 << Hello World >>
 
-I'm using this repo primarily to share "PowerShell" and "Python" scripts, anyone can use this to learn PowerShell and Python.
+I'm using this repo primarily to share "PowerShell" scripts, anyone can use this to learn PowerShell.
 
 Read wiki for more...
 
